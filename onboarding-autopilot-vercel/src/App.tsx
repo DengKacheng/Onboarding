@@ -222,7 +222,6 @@ export default function App() {
                   <p className="mt-2 leading-relaxed text-[#5b657d]">Pick a time on Calendly — 30 minutes, no pressure. You keep the 1-page fix plan even if we never work together.</p>
                   <a href={CALENDLY_URL} target="_blank" rel="noreferrer" className="mt-6 inline-flex w-fit items-center gap-2 rounded-full bg-[#071126] px-6 py-3.5 font-bold text-white hover:brightness-110">Open Calendly — Book 30 min <ArrowUpRight size={18} /></a>
                   <p className="mt-4 text-sm text-[#5b657d]">Prefer email? Just tell us your agency + how many new clients/month and we will send a booking link.</p>
-                  <p className="mt-3 text-xs text-[#5b657d]">Replace CALENDLY_URL at the top of App.tsx with your real link before deploying.</p>
                 </div>
             </div>
           </div>
