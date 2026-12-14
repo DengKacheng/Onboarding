@@ -1,7 +1,7 @@
 import React, { useState } from "react";
 import { ArrowRight, ArrowUpRight, Check, ChevronDown, Clock3, Mail, FileText, CreditCard, ClipboardList, Rocket, MessageSquare, Layers, Video, ShieldCheck, Zap, Timer } from "lucide-react";
 
-const CALENDLY_URL = "https://calendly.com/logandunn1195790/onboarding-audit"; // <-- REPLACE THIS with your real Calendly link
+const CALENDLY_URL = "https://calendly.com/logandunn1195790/onboarding-audit";
 
 
 const automations = [
