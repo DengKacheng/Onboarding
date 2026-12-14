@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --navy: #071126;
+  --navy-2: #0c1a3a;
+  --navy-3: #122452;
+  --ink: #0b1226;
+  --paper: #f6f7f2;
+  --paper-2: #eef1ea;
+  --accent: #ffc531;
+  --accent-ink: #181100;
+  --mint: #8ef0c1;
+  --line: rgba(255, 255, 255, 0.14);
+  --line-dark: rgba(11, 18, 38, 0.14);
+  --muted: #b9c1d8;
+  --muted-dark: #5b657d;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--navy);
+  color: #fff;
+  font-family: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 { font-family: "Space Grotesk", "DM Sans", sans-serif; line-height: 0.98; letter-spacing: -0.035em; }
+a { color: inherit; }
+::selection { background: var(--accent); color: var(--accent-ink); }
+input, select, textarea { font: inherit; }
+input, select { outline: none; }
+input:focus, select:focus { border-color: var(--accent) !important; box-shadow: 0 0 0 3px rgba(255,197,49,.22); }
+.flow-arrow { color: var(--accent); }
+.check { color: #1f9d63; }
