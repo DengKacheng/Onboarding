@@ -73,7 +73,7 @@ export default function App() {
           <div className="mx-auto max-w-6xl px-4 pb-14 pt-10 sm:px-6 sm:pt-16 lg:pb-20">
             <div className="max-w-4xl">
               <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-white/15 px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] text-[#b9c1d8]"><span className="h-2 w-2 rounded-full bg-[var(--mint)]" /> For web design, marketing &amp; creative agencies</p>
-              <h1 className="text-[clamp(2.75rem,8vw,5.25rem)] font-bold">Ambatukam Ngawi Niggabutt<span className="text-[var(--accent)]">per client.</span></h1>
+              <h1 className="text-[clamp(2.75rem,8vw,5.25rem)] font-bold">Get 4–6 hours back <span className="text-[var(--accent)]">per client.</span></h1>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-[#b9c1d8] sm:text-xl">We rebuild your client onboarding so Proposal → Contract → Payment → Intake → Kickoff happens automatically. No more chasing clients across 6 tools.</p>
               <div className="mt-8 flex flex-wrap items-center gap-4">
                 <button onClick={scrollToBooking} className="inline-flex items-center gap-2 rounded-full bg-[var(--accent)] px-6 py-3.5 text-base font-bold text-[#181100] shadow-[0_12px_30px_rgba(255,197,49,.22)] hover:brightness-105">Book a Free Onboarding Audit <ArrowRight size={18} /></button>
